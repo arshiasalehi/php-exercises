@@ -173,16 +173,7 @@ public/
 - PHP 8+  
 - MySQL installed locally  
 
-### 🗄️ Database Setup
-Each exercise includes its own schema seed.
-
-Example:
-```sh
-mysql -u root -p < exercise1-library/database.sql
-mysql -u root -p < exercise2-supplies/database.sql
-mysql -u root -p < exercise3-user-profile/database.sql
-
-📚 Skills Demonstrated
+### 📚 Skills Demonstrated
 	•	PHP fundamentals
 	•	Secure authentication
 	•	PDO & MySQL
